@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kuis Gizi Interaktif - Belajar tentang makanan sehat sambil bermain!">
+  <title>Kuis Gizi - NutriEduBot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="quiz.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">🥗</span>
+          <span class="logo-text">NutriEduBot</span>
+        </a>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Beranda</a>
+          </li>
+          <li class="nav-item">
+            <a href="index.html#fitur" class="nav-link">Fitur</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link active">Kuis Gizi</a>
+          </li>
+        </ul>
+        <button class="mobile-menu-btn" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Quiz Hero -->
+  <section class="quiz-hero">
+    <div class="container">
+      <div class="quiz-hero-content">
+        <span class="quiz-badge">🎮 Belajar Sambil Bermain</span>
+        <h1 class="quiz-hero-title">Kuis Gizi <span class="highlight">Interaktif</span></h1>
+        <p class="quiz-hero-desc">Uji pengetahuanmu tentang makanan sehat dan kumpulkan poin!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Materi Section -->
+  <section class="materi-section" id="materi">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">📚 Materi Pembelajaran</h2>
+        <p class="section-subtitle">Pelajari dulu materinya sebelum mengerjakan kuis!</p>
+      </div>
+
+      <div class="materi-grid">
+        <!-- Materi 1 -->
+        <div class="materi-card" id="materi-1">
+          <div class="materi-header">
+            <span class="materi-icon">🍎</span>
+            <span class="materi-number">Materi 1</span>
+          </div>
+          <h3 class="materi-title">Makanan Bergizi Seimbang</h3>
+          <div class="materi-content">
+            <p>Makanan bergizi seimbang adalah makanan yang mengandung zat gizi dalam jenis dan jumlah yang sesuai dengan kebutuhan tubuh.</p>
+            
+            <h4>🥗 Komponen Gizi Seimbang:</h4>
+            <ul>
+              <li><strong>Karbohidrat</strong> - Sumber energi utama (nasi, roti, kentang)</li>
+              <li><strong>Protein</strong> - Untuk pertumbuhan (telur, ikan, daging, tahu)</li>
+              <li><strong>Lemak</strong> - Cadangan energi (minyak, kacang-kacangan)</li>
+              <li><strong>Vitamin</strong> - Menjaga kesehatan (sayur, buah)</li>
+              <li><strong>Mineral</strong> - Fungsi tubuh (susu, sayuran hijau)</li>
+              <li><strong>Air</strong> - Menjaga cairan tubuh (8 gelas per hari)</li>
+            </ul>
+
+            <div class="materi-tip">
+              <span class="tip-icon">💡</span>
+              <p><strong>Tips:</strong> Isi piringmu dengan 1/3 karbohidrat, 1/3 sayuran, dan 1/3 lauk-pauk!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Materi 2 -->
+        <div class="materi-card" id="materi-2">
+          <div class="materi-header">
+            <span class="materi-icon">🥦</span>
+            <span class="materi-number">Materi 2</span>
+          </div>
+          <h3 class="materi-title">Manfaat Sayur dan Buah</h3>
+          <div class="materi-content">
+            <p>Sayur dan buah sangat penting untuk kesehatan karena mengandung vitamin, mineral, dan serat.</p>
+            
+            <h4>🌈 Manfaat Berdasarkan Warna:</h4>
+            <ul>
+              <li><strong>Hijau (bayam, brokoli)</strong> - Kaya zat besi, baik untuk darah</li>
+              <li><strong>Oranye (wortel, pepaya)</strong> - Vitamin A untuk mata</li>
+              <li><strong>Merah (tomat, semangka)</strong> - Antioksidan untuk jantung</li>
+              <li><strong>Ungu (terong, anggur)</strong> - Baik untuk otak</li>
+              <li><strong>Kuning (pisang, jagung)</strong> - Energi dan pencernaan</li>
+            </ul>
+
+            <div class="materi-tip">
+              <span class="tip-icon">💡</span>
+              <p><strong>Tips:</strong> Makan minimal 5 porsi sayur dan buah setiap hari!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Materi 3 -->
+        <div class="materi-card" id="materi-3">
+          <div class="materi-header">
+            <span class="materi-icon">🍳</span>
+            <span class="materi-number">Materi 3</span>
+          </div>
+          <h3 class="materi-title">Pentingnya Sarapan</h3>
+          <div class="materi-content">
+            <p>Sarapan adalah waktu makan paling penting karena memberikan energi untuk memulai hari.</p>
+            
+            <h4>⭐ Manfaat Sarapan:</h4>
+            <ul>
+              <li>Meningkatkan konsentrasi belajar</li>
+              <li>Memberikan energi untuk aktivitas</li>
+              <li>Menjaga berat badan ideal</li>
+              <li>Meningkatkan mood dan semangat</li>
+              <li>Mencegah makan berlebihan di siang hari</li>
+            </ul>
+
+            <h4>🥣 Contoh Menu Sarapan Sehat:</h4>
+            <ul>
+              <li>Nasi + telur + sayur + buah</li>
+              <li>Roti gandum + selai kacang + susu</li>
+              <li>Oatmeal + pisang + madu</li>
+              <li>Bubur ayam + sayuran</li>
+            </ul>
+
+            <div class="materi-tip">
+              <span class="tip-icon">💡</span>
+              <p><strong>Tips:</strong> Sarapan idealnya dilakukan 1-2 jam setelah bangun tidur!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quiz Section -->
+  <section class="quiz-section" id="kuis">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">🎯 Mulai Kuis</h2>
+        <p class="section-subtitle">Sudah baca materinya? Yuk uji pengetahuanmu!</p>
+      </div>
+
+      <div class="quiz-container" id="quiz-container">
+        <!-- Quiz Start Screen -->
+        <div class="quiz-start" id="quiz-start">
+          <div class="quiz-start-icon">🏆</div>
+          <h3>Kuis Gizi Seimbang</h3>
+          <p>10 pertanyaan pilihan ganda tentang makanan sehat</p>
+          <div class="quiz-info">
+            <div class="quiz-info-item">
+              <span class="info-icon">❓</span>
+              <span>10 Soal</span>
+            </div>
+            <div class="quiz-info-item">
+              <span class="info-icon">⏱️</span>
+              <span>~5 Menit</span>
+            </div>
+            <div class="quiz-info-item">
+              <span class="info-icon">⭐</span>
+              <span>100 Poin</span>
+            </div>
+          </div>
+          <button class="btn btn-start-quiz" id="btn-start-quiz">
+            Mulai Kuis <span class="btn-arrow">→</span>
+          </button>
+        </div>
+
+        <!-- Quiz Questions -->
+        <div class="quiz-questions" id="quiz-questions" style="display: none;">
+          <div class="quiz-progress">
+            <div class="progress-bar">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <span class="progress-text" id="progress-text">Soal 1/10</span>
+          </div>
+
+          <div class="question-container" id="question-container">
+            <!-- Question will be inserted here by JavaScript -->
+          </div>
+
+          <div class="quiz-navigation">
+            <button class="btn btn-prev" id="btn-prev" disabled>← Sebelumnya</button>
+            <button class="btn btn-next" id="btn-next">Selanjutnya →</button>
+            <button class="btn btn-submit" id="btn-submit" style="display: none;">Selesai ✓</button>
+          </div>
+        </div>
+
+        <!-- Quiz Result -->
+        <div class="quiz-result" id="quiz-result" style="display: none;">
+          <div class="result-icon" id="result-icon">🎉</div>
+          <h3 class="result-title" id="result-title">Selamat!</h3>
+          <p class="result-score" id="result-score">Skor: 80/100</p>
+          <p class="result-message" id="result-message">Kamu hebat! Terus belajar tentang makanan sehat ya!</p>
+          <div class="result-stats">
+            <div class="stat-item correct">
+              <span class="stat-number" id="correct-count">8</span>
+              <span class="stat-label">Benar</span>
+            </div>
+            <div class="stat-item wrong">
+              <span class="stat-number" id="wrong-count">2</span>
+              <span class="stat-label">Salah</span>
+            </div>
+          </div>
+          <div class="result-actions">
+            <button class="btn btn-retry" id="btn-retry">🔄 Ulangi Kuis</button>
+            <a href="index.html" class="btn btn-home">🏠 Kembali ke Beranda</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer quiz-footer">
+    <div class="container">
+      <p>© 2025 NutriEduBot. Made with ❤️ for Indonesian Children</p>
+    </div>
+  </footer>
+
+  <script src="quiz.js"></script>
+</body>
+
+</html>
